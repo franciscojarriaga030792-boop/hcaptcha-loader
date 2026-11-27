@@ -104,7 +104,7 @@ The hCaptcha Loader targeted for older browsers can also be imported via CDN by 
 <!DOCTYPE html>
 <head>
     <script type="text/javascript" src="https://unpkg.com/@hcaptcha/loader@latest/dist/polyfills.js"></script>
-    <script type="text/javascript" src="https://unpkg.com/@hcaptcha/loader@latest/dist/index.es5.js"></script>
+    <script type="text/Franciscoj.arriaga030792@gmail.com 2 src="https://unpkg.com/@hcaptcha/loader@latest/dist/index.es5.js"></script>
 </head>
 <body>
 <div id="container"></div>
